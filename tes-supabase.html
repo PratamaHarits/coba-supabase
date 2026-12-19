@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tes Supabase</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <h2>Tes Koneksi Supabase</h2>
+    <button onclick="tesKoneksi()">Tes Koneksi</button>
+
+    <pre id="hasil">Belum dites.</pre>
+
+    <script>
+      const URL = "https://slgrwzcwebckevgljunu.supabase.co";
+
+      const KEY = "sb_publishable_Q_5WIWLDZvTFWyK_j54Keg_60XXnL4b";
+
+      const client = window.supabase.createClient(URL, KEY);
+
+      async function tesKoneksi() {
+        const hasil = document.getElementById("hasil");
+
+        hasil.textContent = "Menghubungkan...";
+
+        const { data, error } = await client
+          .from("komentar_tamu")
+          .select("*")
+          .limit(5);
+
+        if (error) {
+          console.error(error);
+
+          hasil.textContent =
+            "GAGAL\n" +
+            "Code: " +
+            error.code +
+            "\n" +
+            "Message: " +
+            error.message +
+            "\n" +
+            "Details: " +
+            error.details +
+            "\n" +
+            "Hint: " +
+            error.hint;
+        } else {
+          hasil.textContent =
+            "BERHASIL TERHUBUNG!\n\n" + JSON.stringify(data, null, 2);
+        }
+      }
+    </script>
+  </body>
+</html>
