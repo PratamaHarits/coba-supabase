@@ -2,9 +2,9 @@
 // 1. KONFIGURASI SUPABASE
 // =================================
 
-const SUPABASE_URL = "MASUKKAN_PROJECT_URL";
+const SUPABASE_URL = "https://slgrwzcwebckevgljunu.supabase.co/rest/v1/";
 
-const SUPABASE_KEY = "MASUKKAN_PUBLISHABLE_KEY";
+const SUPABASE_KEY = "sb_publishable_Q_5WIWLDZvTFWyK_j54Keg_60XXnL4b";
 
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
