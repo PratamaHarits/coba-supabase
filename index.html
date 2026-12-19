@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Undangan Pernikahan</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Supabase Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Undangan Pernikahan</h1>
+
+      <p>Harits & Pasangan</p>
+
+      <hr />
+
+      <h2>Buku Tamu</h2>
+
+      <p>Silakan tinggalkan ucapan dan doa terbaik.</p>
+
+      <form id="formKomentar">
+        <input
+          type="text"
+          id="nama"
+          placeholder="Nama Anda"
+          maxlength="100"
+          required
+        />
+
+        <textarea
+          id="komentar"
+          placeholder="Tulis ucapan dan doa..."
+          maxlength="1000"
+          required
+        ></textarea>
+
+        <button type="submit" id="btnKirim">Kirim Komentar</button>
+      </form>
+
+      <p id="pesan"></p>
+
+      <hr />
+
+      <h2>Ucapan Tamu</h2>
+
+      <div id="daftarKomentar">Memuat komentar...</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
