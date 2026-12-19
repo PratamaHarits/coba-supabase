@@ -2,7 +2,7 @@
 // 1. KONFIGURASI SUPABASE
 // =================================
 
-const SUPABASE_URL = "https://slgrwzcwebckevgljunu.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://slgrwzcwebckevgljunu.supabase.co";
 
 const SUPABASE_KEY = "sb_publishable_Q_5WIWLDZvTFWyK_j54Keg_60XXnL4b";
 
